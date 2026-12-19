@@ -1,0 +1,10 @@
+# Pinned exactly: the saved model only loads reliably on the version that trained it.
+scikit-learn==1.9.0
+joblib>=1.5,<2
+numpy>=2.0,<3
+pandas>=2.2,<4
+streamlit>=1.50,<2
+altair>=5.5,<7
+fastapi>=0.115,<1
+uvicorn>=0.30
+pydantic>=2.7,<3
